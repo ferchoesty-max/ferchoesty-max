@@ -23,14 +23,6 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Serpiente de contribuciones
-        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake-dark.svg?color_snake=#f4a6aa&color_dots=#232327,#4d2a2d,#7d3a40,#b5525a,#f2797f
-            dist/snake-light.svg?color_snake=#c23d47&color_dots=#ebebef,#f9d3d5,#f2a5aa,#e57880,#d6505a
-
       - name: Estadísticas y lenguajes
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -39,6 +31,14 @@ jobs:
           python3 -m venv .venv
           .venv/bin/pip install --quiet fonttools==4.65.0
           .venv/bin/python scripts/build_stats.py dist
+
+      - name: Serpiente de contribuciones
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#f4a6aa&color_dots=#232327,#4d2a2d,#7d3a40,#b5525a,#f2797f
+            dist/snake-light.svg?color_snake=#c23d47&color_dots=#ebebef,#f9d3d5,#f2a5aa,#e57880,#d6505a
 
       - name: Publicar en la rama output
         uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
