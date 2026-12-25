@@ -1,0 +1,52 @@
+name: Widgets del perfil
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # todos los días, 00:17 en Salamanca (UTC-6)
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write # solo para publicar la rama output
+
+concurrency:
+  group: perfil
+  cancel-in-progress: true
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Serpiente de contribuciones
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#f4a6aa&color_dots=#232327,#4d2a2d,#7d3a40,#b5525a,#f2797f
+            dist/snake-light.svg?color_snake=#c23d47&color_dots=#ebebef,#f9d3d5,#f2a5aa,#e57880,#d6505a
+
+      - name: Estadísticas y lenguajes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install --quiet fonttools==4.65.0
+          .venv/bin/python scripts/build_stats.py dist
+
+      - name: Publicar en la rama output
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+          jekyll: false
+          commit_message: "chore: actualizar widgets del perfil"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

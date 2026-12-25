@@ -1,107 +1,45 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Fernando Tolentino: Ingeniero de Software en formación enfocado en sistemas web full-stack, APIs seguras y nube">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/banner-dark.svg"><img src="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/banner-light.svg" width="100%" alt="Fernando Tolentino: Ingeniero de Software en formación enfocado en sistemas web full-stack, APIs seguras y nube. Disponible para prácticas y roles Jr. Full-Stack / Backend. Salamanca, Guanajuato, México."></picture>
 </p>
 
 <p align="center">
-  <a href="https://portafolio-cv1.vercel.app"><img alt="Ver portafolio" src="https://img.shields.io/badge/Ver%20portafolio-e11d2e?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://portafolio-cv1.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/button-portafolio-dark.svg"><img src="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/button-portafolio-light.svg" width="220" alt="Ver portafolio"></picture></a>
 </p>
 
-## ◢ Sobre mí
-
-**Fernando Daniel Tolentino Uribe**. Ingeniero de Software en formación enfocado en sistemas web full-stack, APIs seguras y nube.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/section-sobre-mi-dark.svg"><img src="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/section-sobre-mi-light.svg" width="100%" alt="Sobre mí"></picture>
 
 Estudiante de 7mo semestre de Ingeniería en Sistemas Computacionales en la Universidad de Guanajuato (DICIS). Diseño y construyo aplicaciones en producción con TypeScript, React, Nuxt, Node.js, Python y PHP, respaldadas por PostgreSQL, Supabase, pruebas automatizadas e integración continua.
 
-- **Ubicación:** Salamanca, Guanajuato, México
-- **Disponibilidad:** prácticas profesionales y roles Jr. Full-Stack / Backend
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/section-stack-dark.svg"><img src="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/section-stack-light.svg" width="100%" alt="Stack principal"></picture>
 
-## ◢ Stack principal
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/stack-dark.svg"><img src="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/stack-light.svg" width="100%" alt="Lenguajes: TypeScript, JavaScript, Python, PHP, SQL, C / C++, Bash. Frontend: React, Next.js, Nuxt, Vue, Tailwind CSS, Vite. Backend y datos: Node.js, Express, Flask, PostgreSQL, Supabase, Firebase. DevOps y pruebas: Docker, GitHub Actions, Vitest, Playwright, Vercel, Render, Arch Linux."></picture>
 
-**Lenguajes**
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/section-proyectos-dark.svg"><img src="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/section-proyectos-light.svg" width="100%" alt="Proyectos"></picture>
 
-<p>
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1c1c22?style=for-the-badge&logo=typescript&logoColor=ff2340">
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1c1c22?style=for-the-badge&logo=javascript&logoColor=ff2340">
-<img alt="Python" src="https://img.shields.io/badge/Python-1c1c22?style=for-the-badge&logo=python&logoColor=ff2340">
-<img alt="PHP" src="https://img.shields.io/badge/PHP-1c1c22?style=for-the-badge&logo=php&logoColor=ff2340">
-<img alt="SQL" src="https://img.shields.io/badge/SQL-1c1c22?style=for-the-badge&logo=postgresql&logoColor=ff2340">
-<img alt="C / C++" src="https://img.shields.io/badge/C%20%2F%20C%2B%2B-1c1c22?style=for-the-badge&logo=cplusplus&logoColor=ff2340">
-<img alt="Bash" src="https://img.shields.io/badge/Bash-1c1c22?style=for-the-badge&logo=gnubash&logoColor=ff2340">
-</p>
+<a href="https://filacero-demo.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/project-filacero-dark.svg"><img src="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/project-filacero-light.svg" width="100%" alt="FilaCero"></picture></a>
+<p align="right"><sub><a href="https://filacero-demo.vercel.app">Demo</a> · <a href="https://github.com/ferchoesty-max/filacero-demo">Código</a></sub></p>
 
-**Frontend**
+<a href="https://cloudbudget-demo.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/project-cloudbudget-dark.svg"><img src="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/project-cloudbudget-light.svg" width="100%" alt="CloudBudget"></picture></a>
+<p align="right"><sub><a href="https://cloudbudget-demo.vercel.app">Demo</a> · <a href="https://github.com/ferchoesty-max/cloudbudget-demo">Código</a></sub></p>
 
-<p>
-<img alt="React" src="https://img.shields.io/badge/React-1c1c22?style=for-the-badge&logo=react&logoColor=ff2340">
-<img alt="Next.js" src="https://img.shields.io/badge/Next.js-1c1c22?style=for-the-badge&logo=nextdotjs&logoColor=ff2340">
-<img alt="Nuxt" src="https://img.shields.io/badge/Nuxt-1c1c22?style=for-the-badge&logo=nuxt&logoColor=ff2340">
-<img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-1c1c22?style=for-the-badge&logo=vuedotjs&logoColor=ff2340">
-<img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-1c1c22?style=for-the-badge&logo=tailwindcss&logoColor=ff2340">
-<img alt="Vite" src="https://img.shields.io/badge/Vite-1c1c22?style=for-the-badge&logo=vite&logoColor=ff2340">
-</p>
+<a href="https://aulamentor-ai.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/project-aulamentor-dark.svg"><img src="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/project-aulamentor-light.svg" width="100%" alt="AulaMentor AI"></picture></a>
+<p align="right"><sub><a href="https://aulamentor-ai.vercel.app">Demo</a> · <a href="https://github.com/ferchoesty-max/aulamentor-ai-demo">Código</a></sub></p>
 
-**Backend y datos**
+<a href="https://pixel-and-voxel.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/project-pixel-voxel-dark.svg"><img src="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/project-pixel-voxel-light.svg" width="100%" alt="Pixel & Voxel"></picture></a>
+<p align="right"><sub><a href="https://pixel-and-voxel.vercel.app">Sitio en vivo</a></sub></p>
 
-<p>
-<img alt="Node.js" src="https://img.shields.io/badge/Node.js-1c1c22?style=for-the-badge&logo=nodedotjs&logoColor=ff2340">
-<img alt="Express" src="https://img.shields.io/badge/Express-1c1c22?style=for-the-badge&logo=express&logoColor=ff2340">
-<img alt="Flask" src="https://img.shields.io/badge/Flask-1c1c22?style=for-the-badge&logo=flask&logoColor=ff2340">
-<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1c1c22?style=for-the-badge&logo=postgresql&logoColor=ff2340">
-<img alt="Supabase" src="https://img.shields.io/badge/Supabase-1c1c22?style=for-the-badge&logo=supabase&logoColor=ff2340">
-<img alt="Firebase" src="https://img.shields.io/badge/Firebase-1c1c22?style=for-the-badge&logo=firebase&logoColor=ff2340">
-</p>
+<a href="https://labcontrol-ug-demo.onrender.com/auth-lab-dicis-0"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/project-labcontrol-dark.svg"><img src="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/project-labcontrol-light.svg" width="100%" alt="LabControl UG"></picture></a>
+<p align="right"><sub><a href="https://labcontrol-ug-demo.onrender.com/auth-lab-dicis-0">Demo</a> · <a href="https://github.com/ferchoesty-max/LabControl-UG">Código</a></sub></p>
 
-**DevOps y pruebas**
-
-<p>
-<img alt="Docker" src="https://img.shields.io/badge/Docker-1c1c22?style=for-the-badge&logo=docker&logoColor=ff2340">
-<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-1c1c22?style=for-the-badge&logo=githubactions&logoColor=ff2340">
-<img alt="Vitest" src="https://img.shields.io/badge/Vitest-1c1c22?style=for-the-badge&logo=vitest&logoColor=ff2340">
-<img alt="Playwright" src="https://img.shields.io/badge/Playwright-1c1c22?style=for-the-badge">
-<img alt="Vercel" src="https://img.shields.io/badge/Vercel-1c1c22?style=for-the-badge&logo=vercel&logoColor=ff2340">
-<img alt="Render" src="https://img.shields.io/badge/Render-1c1c22?style=for-the-badge&logo=render&logoColor=ff2340">
-<img alt="Arch Linux" src="https://img.shields.io/badge/Arch%20Linux-1c1c22?style=for-the-badge&logo=archlinux&logoColor=ff2340">
-</p>
-
-## ◢ Proyectos
-
-### FilaCero
-Sistema de gestión de turnos y ventanillas en PHP 8.5 y PostgreSQL. Kiosco de folios, QR privado por ticket, pantalla pública de sala, panel de operador y métricas diarias.
-
-`PHP 8.5` `PostgreSQL` `Neon` `Tailwind CSS 4` `PHPUnit` `PHPStan` `GitHub Actions` `Vercel`
-
-**[Demo](https://filacero-demo.vercel.app)** · **[Código](https://github.com/ferchoesty-max/filacero-demo)**
-
-### CloudBudget
-Finanzas personales en la nube con presupuestos, metas, gráficas SVG y PWA. JWT obligatorio, aislamiento por usuario y PostgreSQL 17 en Supabase.
-
-`Nuxt 4` `Express 5` `PostgreSQL` `Supabase` `Docker` `Vitest` `Playwright` `GitHub Actions` `Vercel`
-
-**[Demo](https://cloudbudget-demo.vercel.app)** · **[Código](https://github.com/ferchoesty-max/cloudbudget-demo)**
-
-### AulaMentor AI
-Plataforma educativa adaptativa con analítica docente y backend Python. Monorepo con Nuxt 4 y una API en Flask + Pydantic sobre Cloud Firestore.
-
-`Nuxt 4` `Python` `Flask` `Pydantic` `Firestore` `Firebase Auth` `Pytest` `Vercel`
-
-**[Demo](https://aulamentor-ai.vercel.app)** · **[Código](https://github.com/ferchoesty-max/aulamentor-ai-demo)**
-
-### Pixel & Voxel
-Plataforma web comercial para un estudio de grabado láser e impresión 3D. Catálogo tipado, galería con fotos reales del taller, SEO local y cotización directa por WhatsApp.
-
-`Next.js 16` `React 19` `TypeScript` `Tailwind CSS` `Vitest` `Vercel`
-
-**[Sitio en vivo](https://pixel-and-voxel.vercel.app)**
-
-### LabControl UG
-Control y bitácora en tiempo real para laboratorios universitarios (Servicio Social DICIS). QR por mesa, checklist de entrada y salida, actualizaciones por SSE y bitácoras exportables a PDF.
-
-`React 19` `Vite` `Express 5` `Supabase` `PostgreSQL` `PDFKit` `Vitest` `Render`
-
-**[Demo](https://labcontrol-ug-demo.onrender.com/auth-lab-dicis-0)** · **[Código](https://github.com/ferchoesty-max/LabControl-UG)**
-
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/section-actividad-dark.svg"><img src="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/main/assets/section-actividad-light.svg" width="100%" alt="Actividad en GitHub"></picture>
 
 <p align="center">
-  Más detalle, experiencia y CV en <a href="https://portafolio-cv1.vercel.app"><b>portafolio-cv1.vercel.app</b></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/output/stats-dark.svg"><img src="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/output/stats-light.svg" width="49%" alt="Estadísticas de GitHub del último año"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/output/languages-dark.svg"><img src="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/output/languages-light.svg" width="49%" alt="Lenguajes más usados en mis repos públicos"></picture>
 </p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/ferchoesty-max/ferchoesty-max/output/snake-light.svg" width="100%" alt="Serpiente animada que recorre mi calendario de contribuciones"></picture>
+</p>
+
+<p align="center"><sub>Más detalle, experiencia y CV en <a href="https://portafolio-cv1.vercel.app"><b>portafolio-cv1.vercel.app</b></a> · Widgets generados a diario por una GitHub Action de este repo</sub></p>
